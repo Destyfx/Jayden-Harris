@@ -1,0 +1,6 @@
+{
+  "name": "Ezey Arc Delivery System",
+  "description": "SaaS platform to upload personalized creative assets and generate custom branded delivery links for business leads. Features admin dashboard, delivery page, and analytics tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
